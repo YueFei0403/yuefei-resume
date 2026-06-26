@@ -6,7 +6,7 @@
 #   make clean
 
 TEX     := xelatex
-MAIN    ?= yuefei_resume.tex        # <-- overridable
+MAIN    ?= yuefei_resume_amd.tex        # <-- overridable
 OUTDIR  := build
 JOBNAME := $(basename $(notdir $(MAIN)))
 PDF     := $(JOBNAME).pdf
